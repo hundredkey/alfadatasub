@@ -1,0 +1,66 @@
+{
+  "expo": {
+    "name": "Alfadatasub",
+    "slug": "alfadatasub",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/alfadatasub.png",
+    "scheme": "alfadatasub",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.alfadatasub.app",
+      "infoPlist": {
+        "NSContactsUsageDescription": "This app needs access to your contacts to help you quickly select phone numbers for airtime and data purchases.",
+        "NSFaceIDUsageDescription": "This app uses Face ID to securely authenticate you.",
+        "ITSAppUsesNonExemptEncryption": false
+      },
+      "buildNumber": "1"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff",
+        "foregroundImage": "./assets/alfadatasub.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.alfadatasub.vicomapp",
+      "versionCode": 1
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/alfadatasub.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff",
+          "dark": {
+            "backgroundColor": "#000000"
+          }
+        }
+      ],
+      "@react-native-community/datetimepicker",
+      "expo-secure-store",
+      "expo-font",
+      "./withAdiRegistration.js",
+      "./withAndroidReleaseSigning.js",
+      "expo-notifications",
+      "expo-contacts"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "935db1c2-9f69-4ada-95e9-953b3358ba34"
+      },
+      "router": {}
+    },
+    "owner": "vicom-software"
+  }
+}
